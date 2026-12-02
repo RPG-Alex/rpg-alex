@@ -1,16 +1,34 @@
+# Rust & Systems Engineering
 
-Rust-first developer, currently leveling up through real projects and open source.<br>
-Happy to chat about Rust, systems-y backend work, and collaboration.<br>
+I build software in Rust, with a focus on backend systems, developer tooling, data infrastructure, performance and reliability.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000f?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
+My interests include:
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/rpg-alex?cardType=level&theme=github-dark&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+- Rust development, modernization and refactoring
+- Linux systems and database-backed applications
+- Web crawling and automated data acquisition
+- Software correctness, testing and fuzzing
+- Open-source engineering and technical education
 
+## Selected Engineering Projects
 
-### Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+| Project | Focus |
+|---|---|
+| [datasets-rs](https://github.com/commons-research/datasets-rs) | Data discovery, web crawling and persistent data pipelines |
+| [rust-micro-cms](https://github.com/RPG-Alex/rust-micro-cms) | Lightweight Rust content management and REST APIs |
+| [lotus-wikidata-archive](https://github.com/RPG-Alex/lotus-wikidata-archive) | Automated data extraction, validation and reproducible archives |
+| [crate-peek-mcp](https://github.com/RPG-Alex/crate-peek-mcp) | Rust developer tooling and workspace analysis |
+| [ms2atoms](https://github.com/RPG-Alex/ms2atoms) | Experimental machine learning and data processing in Rust |
 
+## Sample Open-Source Contributions
+
+- **Apache DataFusion SQL Parser:** [SQL dialect fuzzing](https://github.com/apache/datafusion-sqlparser-rs/pull/2203) and [parser error handling](https://github.com/apache/datafusion-sqlparser-rs/pull/2207).
+- **ndarray:** [Rust borrowing and usage improvements](https://github.com/rust-ndarray/ndarray/pull/1571) and [documentation and linting](https://github.com/rust-ndarray/ndarray/pull/1576).
+- **datasets-rs:** [Crawler implementation](https://github.com/commons-research/datasets-rs/pull/26).
+- **smiles-rs:** [Archive support](https://github.com/earth-metabolome-initiative/smiles-rs/pull/36) and [dataset modularization](https://github.com/earth-metabolome-initiative/smiles-rs/pull/35).
+- **zenodo-rs:** [API client improvements](https://github.com/LucaCappelletti94/zenodo-rs/pull/11).
+- **quantsupport:** [Idiomatic Rust modernization](https://github.com/jmelo11/quantsupport/pull/46).
+
+## Writing
+
+I write about Rust, software engineering and technical research at [Hemomorphic](https://hemomorphic.alexblood.net). 
