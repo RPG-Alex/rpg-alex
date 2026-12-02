@@ -20,7 +20,7 @@ My interests include:
 | [crate-peek-mcp](https://github.com/RPG-Alex/crate-peek-mcp) | Rust developer tooling and workspace analysis |
 | [ms2atoms](https://github.com/RPG-Alex/ms2atoms) | Experimental machine learning and data processing in Rust |
 
-## Sample Open-Source Contributions
+## Selected Open-Source Contributions
 
 - **Apache DataFusion SQL Parser:** [SQL dialect fuzzing](https://github.com/apache/datafusion-sqlparser-rs/pull/2203) and [parser error handling](https://github.com/apache/datafusion-sqlparser-rs/pull/2207).
 - **ndarray:** [Rust borrowing and usage improvements](https://github.com/rust-ndarray/ndarray/pull/1571) and [documentation and linting](https://github.com/rust-ndarray/ndarray/pull/1576).
